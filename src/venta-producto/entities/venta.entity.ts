@@ -1,7 +1,6 @@
-import { Empleado } from 'src/empleado/entities/empleado.entity';
-import { Factura } from 'src/factura/entities/factura.entity';
-import { Entity, PrimaryGeneratedColumn, Column, Unique, ManyToOne, JoinColumn } from 'typeorm';
-
+import { Empleado } from "src/empleado/entities/empleado.entity";
+import { Factura } from "src/factura/entities/factura.entity";
+import { Column, Entity, JoinColumn, ManyToOne, PrimaryGeneratedColumn, Unique } from "typeorm";
 
 @Entity('ventas')
 @Unique(['id'])

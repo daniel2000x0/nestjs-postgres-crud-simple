@@ -9,16 +9,16 @@ import { Repository } from 'typeorm';
 @Injectable()
 export class VentaProductoService {
     constructor(
-      @InjectRepository(VentaProducto) private readonly ventaRepository:Repository<VentaProducto>,
+      @InjectRepository(VentaProducto) private readonly ventapRepository:Repository<VentaProducto>,
   ){}
   async create(createVentaProductoDto: CreateVentaProductoDto): Promise<VentaProducto>{
 
-     const newVenta = this.ventaRepository.create(createVentaProductoDto);
-     return await this.ventaRepository.save(newVenta);
+     const newVenta = this.ventapRepository.create(createVentaProductoDto);
+     return await this.ventapRepository.save(newVenta);
   }
 
  async findAll(): Promise<VentaProducto[]> {
-       return await this.ventaRepository.find();
+       return await this.ventapRepository.find();
   }
 
  async findOne(id: number):Promise<VentaProducto>{
@@ -37,8 +37,8 @@ export class VentaProductoService {
       throw new BadRequestException({ message: 'User not found' });
     }
 
-    const updateventa = this.ventaRepository.merge(ventaproducto, updateVentaProductoDto);
-    return await this.ventaRepository.save(updateventa);
+    const updateventa = this.ventapRepository.merge(ventaproducto, updateVentaProductoDto);
+    return await this.ventapRepository.save(updateventa);
   }
 
  async  remove(id: number): Promise <VentaProducto> {
@@ -47,6 +47,6 @@ export class VentaProductoService {
     if(!venta){
      throw  new BadRequestException({message:'Cliente  not  found'});
     }
-    return await this.ventaRepository.remove(venta);
+    return await this.ventapRepository.remove(venta);
   }
 }

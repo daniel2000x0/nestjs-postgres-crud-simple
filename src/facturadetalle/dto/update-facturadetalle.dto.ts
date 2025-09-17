@@ -1,4 +1,5 @@
 import { PartialType } from '@nestjs/mapped-types';
-import { CreateFacturadetalleDto } from './create-facturadetalle.dto';
+import { CreateFacturaDetalleDto } from './create-facturadetalle.dto';
 
-export class UpdateFacturadetalleDto extends PartialType(CreateFacturadetalleDto) {}
+
+export class UpdateFacturadetalleDto extends PartialType(CreateFacturaDetalleDto ) {}

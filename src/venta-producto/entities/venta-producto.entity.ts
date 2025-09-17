@@ -1,6 +1,7 @@
 import { Producto } from 'src/producto/entities/producto.entity';
-import { Venta } from 'src/venta/entities/venta.entity';
+
 import { Entity, PrimaryGeneratedColumn, Column, Unique, Check, ManyToOne, JoinColumn } from 'typeorm';
+import { Venta } from './venta.entity';
 
 
 @Entity('ventas_productos')
