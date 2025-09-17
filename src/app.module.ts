@@ -12,7 +12,17 @@ import { ProveedorModule } from './proveedor/proveedor.module';
 import { CompraClienteModule } from './compra-cliente/compra-cliente.module';
 
 @Module({
-  imports: [VentaModule, ClienteModule, FacturaModule, FacturadetalleModule, ProductoModule, EmpleadoModule, VentaProductoModule, ProveedorModule, CompraClienteModule],
+  imports: [
+    VentaModule,
+    ClienteModule,
+    FacturaModule,
+    FacturadetalleModule,
+    ProductoModule,
+    EmpleadoModule,
+    VentaProductoModule,
+    ProveedorModule,
+    CompraClienteModule
+  ],
   controllers: [AppController],
   providers: [AppService],
 })
