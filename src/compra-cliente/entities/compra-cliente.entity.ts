@@ -1,5 +1,6 @@
 import { Cliente } from 'src/cliente/entities/cliente.entity';
-import { Venta } from 'src/venta-producto/entities/venta.entity';
+import { Venta } from 'src/venta/entities/venta.entity';
+
 
 import {
   Entity,

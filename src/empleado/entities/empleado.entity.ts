@@ -23,7 +23,7 @@ export class Empleado {
   @Column()
   edad: number;
 
-  @Column()
+@Column({ nullable: true })
   fecha_nac: Date;
 
   @Column({ length: 50 })
@@ -53,7 +53,7 @@ export class Empleado {
   @Column({ length: 30 })
   antiguedad: string;
 
-  @Column()
+  @Column({nullable: true} )
   fecha_ingreso: Date;
 
   @Column('decimal', { precision: 10, scale: 2 })

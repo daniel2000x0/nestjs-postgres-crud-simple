@@ -16,7 +16,7 @@ export class Factura {
   @Column({ length: 200 })
   codigo: string;
 
-  @Column()
+  @Column({nullable: true})
   fecha: Date;
 
   @Column({ type: 'time' })
